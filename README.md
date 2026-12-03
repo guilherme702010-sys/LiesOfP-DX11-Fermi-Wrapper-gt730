@@ -1,14 +1,12 @@
-# LiesOfP-DX11-Fermi-Wrapper-gt730
-
-# Lies of P - DX11.1-to-DX11.0 Wrapper (Fermi / Legacy GPUs)
+# Lies of P - DX11.1-to-DX11.0 Wrapper (GT 730 Fermi)
 
 Uma `d3d11.dll` customizada escrita em C++ e desenvolvida especificamente para fazer o **Lies of P** (Unreal Engine 4) rodar em placas de vídeo antigas limitadas ao **DirectX 11 (`Feature Level 11_0`)** e **sem suporte a Vulkan** (como a arquitetura NVIDIA Fermi).
 
 ---
 
 ## 🎯 O Problema
-O *Lies of P* exige DirectX 12 ou `D3D_FEATURE_LEVEL_11_1` por padrão para abrir. Em placas antigas como a **GT 730 (GF108 Fermi)**, **GTX 550 Ti** ou **GTX 560**:
-* Soluções como **DXVK** não funcionam porque essas GPUs não possuem suporte a Vulkan.
+O *Lies of P* exige DirectX 12 ou `D3D_FEATURE_LEVEL_11_1` por padrão para abrir. Na **GT 730 (GF108 Fermi)**:
+* Soluções como **DXVK** não funcionam porque a GPU não possui suporte a Vulkan.
 * Emuladores via CPU (como o `dxcpl` / WARP) jogam todo o processamento para o processador, tornando o jogo injogável (1 a 3 FPS).
 
 ## 💡 A Solução
@@ -16,12 +14,12 @@ Este *wrapper* intercepta e adapta as chamadas específicas da `d3d11.dll` exigi
 
 ---
 
-## 🎮 Compatibilidade Testada
+## 🎮 Hardware Testado
 * **Jogo:** Lies of P (PC)
-* **Placa testada:** NVIDIA GeForce GT 730 (Chip GF108 Fermi, DDR3, Driver 391.25)
-* **Resultado:** ✅ Abre e roda em *gameplay* com excelente estabilidade e desempenho.
+* **Placa testada:** NVIDIA GeForce GT 730 (Chip GF108 Fermi, 4gb de ran DDR3, Driver 391.25)
+* **Resultado:** ✅ Abre e roda em *gameplay* 
 
-*(Nota: Esta versão foi feita sob medida para o **Lies of P**. Pode funcionar em outros jogos baseados na Unreal Engine 4 com a mesma trava de DX11_1, mas não é garantido.)*
+*(Nota: Até o momento, esta DLL foi testada **apenas na GT 730 Fermi**. Pode funcionar em outras placas presas no DirectX 11_0 ou em outros jogos da Unreal Engine 4, mas ainda não foi testado — se você testar em outro hardware, compartilhe o resultado!)*
 
 ---
 
@@ -45,7 +43,7 @@ Este *wrapper* intercepta e adapta as chamadas específicas da `d3d11.dll` exigi
 ---
 
 ## 🌎 English Summary
-A custom C++ `d3d11.dll` wrapper tailored specifically to run **Lies of P** on legacy GPUs limited to **Direct3D 11 (`Feature Level 11_0`) without Vulkan support** (such as NVIDIA Fermi GF108/GF116). Place `d3d11.dll` inside `LiesofP\Binaries\Win64\` and launch the game with the `-dx11` argument. Tested and running smoothly on a GT 730 Fermi.
+A custom C++ `d3d11.dll` wrapper tailored specifically to run **Lies of P** on legacy GPUs limited to **DirectX 11 (`Feature Level 11_0`) without Vulkan support**. Place `d3d11.dll` inside `LiesofP\Binaries\Win64\` and launch the game with the `-dx11` argument. Tested **only on an NVIDIA GT 730 (GF108 Fermi)** so far.
 
 ---
 
