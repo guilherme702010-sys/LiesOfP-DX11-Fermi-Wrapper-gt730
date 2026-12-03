@@ -26,7 +26,7 @@ Este *wrapper* intercepta e adapta as chamadas específicas da `d3d11.dll` exigi
 ## 🚀 Como Usar (Para Jogadores)
 
 1. **Baixe a DLL:** Vá até a aba **[Releases](../../releases)** aqui no GitHub e baixe o arquivo `d3d11.dll`.
-2. **Cole na pasta do executável:** Copie a `d3d11.dll` para a pasta onde fica o executável real do jogo:
+2. **Cole na pasta do executável:** Copie a `d3d11.dll` para a pasta onde fica o executável real do jogo e tambem o MinHook.x64.dll :
    `Lies of P\LiesofP\Binaries\Win64\` (junto ao arquivo `LOP-Win64-Shipping.exe`).
 3. **Force o modo DirectX 11 (Obrigatório):**
    * **Via Atalho (Windows):** Crie um atalho do `LOP-Win64-Shipping.exe` (ou use o atalho do jogo), clique com o botão direito nele > **Propriedades** > no campo **Destino**, dê um espaço no final após as aspas e adicione `-dx11` (Exemplo: `"C:\...\LOP-Win64-Shipping.exe" -dx11`). Clique em **Aplicar** e abra o jogo por esse atalho.
